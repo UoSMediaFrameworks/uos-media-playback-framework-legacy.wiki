@@ -51,4 +51,15 @@ An optional configuration parameter can be set allowing the period of time befor
 
 # Themes
 
+Any number of themes can be created within a Scene.  Themes provide a grouping option, allowing media to be grouped using tags.
+
+```javascript
+"themes": {
+    "sound-only": "waterfall, bird noise",
+    "Environment": "landscape, hillside"
+}
+```
+
+The above example shows two themes created, used to group distinct media sets within a Scene.  Themes provide extended playback options.  Themes can also be used further for the discovery of Scenes within the application.  More on this will be covered in a latter section.
+
 # Media Objects
