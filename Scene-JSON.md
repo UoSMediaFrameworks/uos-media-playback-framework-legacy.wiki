@@ -1,0 +1,54 @@
+# Creating and editing a scene
+
+Scenes are currently comprised of three key elements, Scene configuration parameters, themes and attached media.  The configuration parameters will be described below.  Scene configuration parameters allow customisation of the Scene playback mechanisms for the media attached to the Scene.  Themes will be covered separately.
+
+```javascript
+{
+	"name": "scene-name",
+	"maximumOnScreen": {
+		"image": 3,
+		"text": 1,
+		"video": 1,
+		"audio": 1
+	},
+	"displayDuration": 10,
+	"displayInterval": 3,
+	"transitionDuration": 1.4,
+	"themes": {},
+	"style": {
+		"backgroundColor": "black"
+	},
+	"scene": []
+}
+```
+
+```javascript
+        "displayDuration": 10,
+	"displayInterval": 3,
+	"transitionDuration": 1.4,
+```
+
+* displayDuration - In seconds, how long to display media for
+* displayInterval - In seconds, when to try to add media to the display
+* transitionDuration - In seconds, the period of time for transition in or out
+
+```javascript
+       "maximumOnScreen": {
+		"image": 3,
+		"text": 1,
+		"video": 1,
+		"audio": 1
+	},
+```
+
+* maximumOnScreen - Enforce the maximum number of each media type during playback
+
+# Optional Configuration Parameters
+
+` "sceneTransition": 15 [Default],`
+
+An optional configuration parameter can be set allowing the period of time before transition of the scene to be set, this allows adjustment of how the Scene is played back as part of a playlist 
+
+# Themes
+
+# Media Objects
