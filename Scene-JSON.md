@@ -64,7 +64,13 @@ The above example shows two themes created, used to group distinct media sets wi
 
 # Media Objects
 
-Currently four distinctions are made for media objects, below each one is described with some examples
+Currently four distinctions are made for media objects, below each one is described with some examples.  Each media object will provide some common properties, such as tags, type and style
+
+* tags - example `"tags": "Bird song, Audio" ` - Tags are provided within a string, as a list of comma separated values.  Tags allow the association of some meta data to describe the media objects.  Tags can then be used within Themes (a grouping of common media)
+
+* type - This value is auto completed when added to the scene and denotes the type of media
+
+* style - CSS driven display rules for that specific media objects.  This allows the individual change of style during display
 
 ## Text Media Objects
 
@@ -75,7 +81,20 @@ Currently four distinctions are made for media objects, below each one is descri
 Video media objects are supported via Vimeo and our own implemented video store.  This allows video to be added using a vimeo URL or a video file to be selected for upload.  For best playback performance, uploading video media through the upload section of the Scene editor is recommended.
 
 ```javascript
-<Examples of video media objects>
+{
+			"tags": "documentary, guide",
+			"type": "video",
+			"url": "https://devuosassetstore.blob.core.windows.net/assetstoredev/video/raw/58684863e256a40914e8937c/InsookStudio Broll Seated MS.mov",
+			"volume": 50,
+			"style": {
+				"z-index": "1",
+				"position": "absolute",
+				"left": "5px",
+				"top": "5px"
+			},
+			"autoreplay": 1,
+			"_id": "58684869e85326fcdb36339d"
+		},
 ```
 
 ## Modifying the display playback of Media Objects using CSS
