@@ -76,6 +76,22 @@ Currently four distinctions are made for media objects, below each one is descri
 
 ## Audio Media Objects
 
+Audio within Media Frameworks is handled using Soundcloud.
+
+## Image Media Objects
+
+```javascript
+{
+			"tags": "ComputerGraphics, solar system, planets, gravity, C",
+			"type": "image",
+			"url": "https://devuosassetstore.blob.core.windows.net/assetstoredev/586f8d357490b412f082ba00/PLANETS.png",
+			"style": {
+				"z-index": "1"
+			},
+			"_id": "586f8d5eb8678acc10b15968"
+		},
+```
+
 ## Video Media Objects
 
 Video media objects are supported via Vimeo and our own implemented video store.  This allows video to be added using a vimeo URL or a video file to be selected for upload.  For best playback performance, uploading video media through the upload section of the Scene editor is recommended.
