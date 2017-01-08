@@ -74,6 +74,19 @@ Currently four distinctions are made for media objects, below each one is descri
 
 ## Text Media Objects
 
+```javascript
+{
+			"tags": "",
+			"type": "text",
+			"text": "Text_Test_5 font change",
+			"_id": "5799e35441cd81c471e29c6f",
+			"style": {
+				"z-index": 1,
+				"font-family": "Arial, Helvetica, sans-serif"
+			}
+		}
+```
+
 ## Audio Media Objects
 
 Audio within Media Frameworks is handled using Soundcloud.
