@@ -131,3 +131,33 @@ Video media objects are supported via Vimeo and our own implemented video store.
 Each media object an describe some additional changes to display to be made, this is achieved using CSS.
 
 <CSS examples>
+
+## Scene Playback Rules
+
+A number of playback rules are designed to allow media to be played back in three different modes
+1. (DEFAULT) Shuffle all media and playback media selected at random, the random selection has some constraints wherein all media (by type) is played once before the any media can be repeated.
+2. Linear playback and random playback, wherein the linear specified media is played before the random media.  With two distinct options for the random playback to allow only media not sequenced in the linear ordering or the full media list to be used for random playback
+3. Linear playback only
+
+
+### 1. (DEFAULT) Shuffle all media and playback media selected at random
+
+No scene JSON rules specified
+
+### 2. Linear playback and random playback
+
+forceFullSequencePlayback allows the linear media during playback to be fully played before moving to the next sequence
+
+```javascript
+"isLinearOptions": "playAllMedia" || "playRemainingMedia",
+"forceFullSequencePlayback": true || false
+```
+
+### 3. Linear playback only
+
+forceFullSequencePlayback allows the linear media during playback to be fully played before moving to the next sequence
+
+```javascript
+"isLinearOptions": "playOnlySequencedMedia",
+"forceFullSequencePlayback": true || false
+```
