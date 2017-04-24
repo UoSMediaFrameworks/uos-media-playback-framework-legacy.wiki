@@ -22,6 +22,8 @@ Scenes are currently comprised of three key elements, Scene configuration parame
 }
 ```
 
+### Simple Playback controls
+
 ```javascript
         "displayDuration": 10,
 	"displayInterval": 3,
@@ -136,9 +138,10 @@ Each media object an describe some additional changes to display to be made, thi
 
 A number of playback rules are designed to allow media to be played back in three different modes
 1. (DEFAULT) Shuffle all media and playback media selected at random, the random selection has some constraints wherein all media (by type) is played once before the any media can be repeated.
-2. Linear playback and random playback, wherein the linear specified media is played before the random media.  With two distinct options for the random playback to allow only media not sequenced in the linear ordering or the full media list to be used for random playback
-3. Linear playback only
+2. Linear playback* and random playback, wherein the linear specified media is played before the random media.  With two distinct options for the random playback to allow only media not sequenced in the linear ordering or the full media list to be used for random playback
+3. Linear playback* only
 
+* Linear playback overrides the Simple Playback controls specified in the Scene JSON. For details of these controls overridden, go to the Simple Playback controls section at the top of the document.
 
 ### 1. (DEFAULT) Shuffle all media and playback media selected at random
 
@@ -160,4 +163,35 @@ forceFullSequencePlayback allows the linear media during playback to be fully pl
 ```javascript
 "isLinearOptions": "playOnlySequencedMedia",
 "forceFullSequencePlayback": true || false
+```
+
+### Sequencing Media Objects
+
+For media to be included in linear playback, the medias JSON must be updated to include a sequenceNumber.  This allows the media to be ordered during playback.  Take note of the above sections details on the Scene property forceFullSequencePlayback.
+
+```javascript
+"sequenceNumber": 1
+```
+
+```javascript
+{
+			"tags": "",
+			"type": "text",
+			"text": "Sequence 1",
+			"style": {
+				"z-index": "1"
+			},
+			"_id": "5896394226f0da3408ed8bb9",
+			"sequenceNumber": 1
+		},
+		{
+			"tags": "",
+			"type": "text",
+			"text": " Sequence 2",
+			"style": {
+				"z-index": "1"
+			},
+			"_id": "5896394a26f0da3408ed8bba",
+			"sequenceNumber": 2
+		}
 ```
