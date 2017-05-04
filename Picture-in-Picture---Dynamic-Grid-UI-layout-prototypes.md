@@ -1,3 +1,7 @@
+## Status
+
+Currently living in it's own branch
+- Some features improvements/changes will be made most likely before pull through into dev
 
 ## Picture in Picture prototype
 
@@ -6,7 +10,7 @@ Allow a graph to be displayed in the corner of a player, with ability to be the 
 ### TODOs
 
 1. Build IFRAME src address based off the room param used in the pip url address
-2. Allow the graph and player to be toggled between small or large sections of UI
+2. Finalise the tool bar that is currently always displayed.  This process is finalising the set of UI tools available to the users
 3. Replace IFRAME to use a react wrapper for the D3 graph
 
 ## Dynamic Grid UI layout prototype
